@@ -8,6 +8,7 @@
 | [0053-maximum-subarray](https://github.com/riyaraj-web/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0063-unique-paths-ii](https://github.com/riyaraj-web/LeetCode/tree/main/0063-unique-paths-ii/) | Medium |
 | [0134-gas-station](https://github.com/riyaraj-web/LeetCode/tree/main/0134-gas-station/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/riyaraj-web/LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/riyaraj-web/LeetCode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0169-majority-element](https://github.com/riyaraj-web/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/riyaraj-web/LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
@@ -127,6 +128,7 @@
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/riyaraj-web/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0063-unique-paths-ii](https://github.com/riyaraj-web/LeetCode/tree/main/0063-unique-paths-ii/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/riyaraj-web/LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0322-coin-change](https://github.com/riyaraj-web/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0542-01-matrix](https://github.com/riyaraj-web/LeetCode/tree/main/0542-01-matrix/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/riyaraj-web/LeetCode/tree/main/0678-valid-parenthesis-string/) | Medium |
